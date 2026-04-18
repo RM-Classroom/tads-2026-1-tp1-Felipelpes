@@ -1,0 +1,274 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\felip\\source\\repos\\LocadoraVeiculos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2BBFEB4-3C0B-4731-B1F0-134C48D7EB71}|LocadoraVeiculos\\LocadoraVeiculos.csproj|c:\\users\\felip\\source\\repos\\locadoraveiculos\\locadoraveiculos\\models\\veiculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2BBFEB4-3C0B-4731-B1F0-134C48D7EB71}|LocadoraVeiculos\\LocadoraVeiculos.csproj|solutionrelative:locadoraveiculos\\models\\veiculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2BBFEB4-3C0B-4731-B1F0-134C48D7EB71}|LocadoraVeiculos\\LocadoraVeiculos.csproj|c:\\users\\felip\\source\\repos\\locadoraveiculos\\locadoraveiculos\\controllers\\aluguelcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2BBFEB4-3C0B-4731-B1F0-134C48D7EB71}|LocadoraVeiculos\\LocadoraVeiculos.csproj|solutionrelative:locadoraveiculos\\controllers\\aluguelcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2BBFEB4-3C0B-4731-B1F0-134C48D7EB71}|LocadoraVeiculos\\LocadoraVeiculos.csproj|c:\\users\\felip\\source\\repos\\locadoraveiculos\\locadoraveiculos\\controllers\\veiculocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2BBFEB4-3C0B-4731-B1F0-134C48D7EB71}|LocadoraVeiculos\\LocadoraVeiculos.csproj|solutionrelative:locadoraveiculos\\controllers\\veiculocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2BBFEB4-3C0B-4731-B1F0-134C48D7EB71}|LocadoraVeiculos\\LocadoraVeiculos.csproj|c:\\users\\felip\\source\\repos\\locadoraveiculos\\locadoraveiculos\\controllers\\categoriacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2BBFEB4-3C0B-4731-B1F0-134C48D7EB71}|LocadoraVeiculos\\LocadoraVeiculos.csproj|solutionrelative:locadoraveiculos\\controllers\\categoriacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2BBFEB4-3C0B-4731-B1F0-134C48D7EB71}|LocadoraVeiculos\\LocadoraVeiculos.csproj|c:\\users\\felip\\source\\repos\\locadoraveiculos\\locadoraveiculos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2BBFEB4-3C0B-4731-B1F0-134C48D7EB71}|LocadoraVeiculos\\LocadoraVeiculos.csproj|solutionrelative:locadoraveiculos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2BBFEB4-3C0B-4731-B1F0-134C48D7EB71}|LocadoraVeiculos\\LocadoraVeiculos.csproj|c:\\users\\felip\\source\\repos\\locadoraveiculos\\locadoraveiculos\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2BBFEB4-3C0B-4731-B1F0-134C48D7EB71}|LocadoraVeiculos\\LocadoraVeiculos.csproj|solutionrelative:locadoraveiculos\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2BBFEB4-3C0B-4731-B1F0-134C48D7EB71}|LocadoraVeiculos\\LocadoraVeiculos.csproj|c:\\users\\felip\\source\\repos\\locadoraveiculos\\locadoraveiculos\\controllers\\fabricantecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2BBFEB4-3C0B-4731-B1F0-134C48D7EB71}|LocadoraVeiculos\\LocadoraVeiculos.csproj|solutionrelative:locadoraveiculos\\controllers\\fabricantecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2BBFEB4-3C0B-4731-B1F0-134C48D7EB71}|LocadoraVeiculos\\LocadoraVeiculos.csproj|c:\\users\\felip\\source\\repos\\locadoraveiculos\\locadoraveiculos\\controllers\\clientecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2BBFEB4-3C0B-4731-B1F0-134C48D7EB71}|LocadoraVeiculos\\LocadoraVeiculos.csproj|solutionrelative:locadoraveiculos\\controllers\\clientecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2BBFEB4-3C0B-4731-B1F0-134C48D7EB71}|LocadoraVeiculos\\LocadoraVeiculos.csproj|c:\\users\\felip\\source\\repos\\locadoraveiculos\\locadoraveiculos\\models\\aluguel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2BBFEB4-3C0B-4731-B1F0-134C48D7EB71}|LocadoraVeiculos\\LocadoraVeiculos.csproj|solutionrelative:locadoraveiculos\\models\\aluguel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2BBFEB4-3C0B-4731-B1F0-134C48D7EB71}|LocadoraVeiculos\\LocadoraVeiculos.csproj|c:\\users\\felip\\source\\repos\\locadoraveiculos\\locadoraveiculos\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2BBFEB4-3C0B-4731-B1F0-134C48D7EB71}|LocadoraVeiculos\\LocadoraVeiculos.csproj|solutionrelative:locadoraveiculos\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2BBFEB4-3C0B-4731-B1F0-134C48D7EB71}|LocadoraVeiculos\\LocadoraVeiculos.csproj|c:\\users\\felip\\source\\repos\\locadoraveiculos\\locadoraveiculos\\models\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2BBFEB4-3C0B-4731-B1F0-134C48D7EB71}|LocadoraVeiculos\\LocadoraVeiculos.csproj|solutionrelative:locadoraveiculos\\models\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2BBFEB4-3C0B-4731-B1F0-134C48D7EB71}|LocadoraVeiculos\\LocadoraVeiculos.csproj|c:\\users\\felip\\source\\repos\\locadoraveiculos\\locadoraveiculos\\models\\fabricante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2BBFEB4-3C0B-4731-B1F0-134C48D7EB71}|LocadoraVeiculos\\LocadoraVeiculos.csproj|solutionrelative:locadoraveiculos\\models\\fabricante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2BBFEB4-3C0B-4731-B1F0-134C48D7EB71}|LocadoraVeiculos\\LocadoraVeiculos.csproj|c:\\users\\felip\\source\\repos\\locadoraveiculos\\locadoraveiculos\\models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2BBFEB4-3C0B-4731-B1F0-134C48D7EB71}|LocadoraVeiculos\\LocadoraVeiculos.csproj|solutionrelative:locadoraveiculos\\models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2BBFEB4-3C0B-4731-B1F0-134C48D7EB71}|LocadoraVeiculos\\LocadoraVeiculos.csproj|c:\\users\\felip\\source\\repos\\locadoraveiculos\\locadoraveiculos\\data\\locadoracontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2BBFEB4-3C0B-4731-B1F0-134C48D7EB71}|LocadoraVeiculos\\LocadoraVeiculos.csproj|solutionrelative:locadoraveiculos\\data\\locadoracontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2BBFEB4-3C0B-4731-B1F0-134C48D7EB71}|LocadoraVeiculos\\LocadoraVeiculos.csproj|c:\\users\\felip\\source\\repos\\locadoraveiculos\\locadoraveiculos\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2BBFEB4-3C0B-4731-B1F0-134C48D7EB71}|LocadoraVeiculos\\LocadoraVeiculos.csproj|solutionrelative:locadoraveiculos\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 12,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\felip\\source\\repos\\LocadoraVeiculos\\LocadoraVeiculos\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "LocadoraVeiculos\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\felip\\source\\repos\\LocadoraVeiculos\\LocadoraVeiculos\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "LocadoraVeiculos\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T01:59:53.337Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CategoriaController.cs",
+              "DocumentMoniker": "C:\\Users\\felip\\source\\repos\\LocadoraVeiculos\\LocadoraVeiculos\\Controllers\\CategoriaController.cs",
+              "RelativeDocumentMoniker": "LocadoraVeiculos\\Controllers\\CategoriaController.cs",
+              "ToolTip": "C:\\Users\\felip\\source\\repos\\LocadoraVeiculos\\LocadoraVeiculos\\Controllers\\CategoriaController.cs",
+              "RelativeToolTip": "LocadoraVeiculos\\Controllers\\CategoriaController.cs",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAswFYAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T01:08:32.453Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AluguelController.cs",
+              "DocumentMoniker": "C:\\Users\\felip\\source\\repos\\LocadoraVeiculos\\LocadoraVeiculos\\Controllers\\AluguelController.cs",
+              "RelativeDocumentMoniker": "LocadoraVeiculos\\Controllers\\AluguelController.cs",
+              "ToolTip": "C:\\Users\\felip\\source\\repos\\LocadoraVeiculos\\LocadoraVeiculos\\Controllers\\AluguelController.cs",
+              "RelativeToolTip": "LocadoraVeiculos\\Controllers\\AluguelController.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAqwDsAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T01:06:42.541Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "VeiculoController.cs",
+              "DocumentMoniker": "C:\\Users\\felip\\source\\repos\\LocadoraVeiculos\\LocadoraVeiculos\\Controllers\\VeiculoController.cs",
+              "RelativeDocumentMoniker": "LocadoraVeiculos\\Controllers\\VeiculoController.cs",
+              "ToolTip": "C:\\Users\\felip\\source\\repos\\LocadoraVeiculos\\LocadoraVeiculos\\Controllers\\VeiculoController.cs",
+              "RelativeToolTip": "LocadoraVeiculos\\Controllers\\VeiculoController.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAgwJQAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T01:05:40.461Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ClienteController.cs",
+              "DocumentMoniker": "C:\\Users\\felip\\source\\repos\\LocadoraVeiculos\\LocadoraVeiculos\\Controllers\\ClienteController.cs",
+              "RelativeDocumentMoniker": "LocadoraVeiculos\\Controllers\\ClienteController.cs",
+              "ToolTip": "C:\\Users\\felip\\source\\repos\\LocadoraVeiculos\\LocadoraVeiculos\\Controllers\\ClienteController.cs",
+              "RelativeToolTip": "LocadoraVeiculos\\Controllers\\ClienteController.cs",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAswFcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T01:04:14.581Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FabricanteController.cs",
+              "DocumentMoniker": "C:\\Users\\felip\\source\\repos\\LocadoraVeiculos\\LocadoraVeiculos\\Controllers\\FabricanteController.cs",
+              "RelativeDocumentMoniker": "LocadoraVeiculos\\Controllers\\FabricanteController.cs",
+              "ToolTip": "C:\\Users\\felip\\source\\repos\\LocadoraVeiculos\\LocadoraVeiculos\\Controllers\\FabricanteController.cs",
+              "RelativeToolTip": "LocadoraVeiculos\\Controllers\\FabricanteController.cs",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAswFcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T00:57:17.151Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\Users\\felip\\source\\repos\\LocadoraVeiculos\\LocadoraVeiculos\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "LocadoraVeiculos\\WeatherForecast.cs",
+              "ToolTip": "C:\\Users\\felip\\source\\repos\\LocadoraVeiculos\\LocadoraVeiculos\\WeatherForecast.cs",
+              "RelativeToolTip": "LocadoraVeiculos\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T23:08:04.483Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\felip\\source\\repos\\LocadoraVeiculos\\LocadoraVeiculos\\appsettings.json",
+              "RelativeDocumentMoniker": "LocadoraVeiculos\\appsettings.json",
+              "ToolTip": "C:\\Users\\felip\\source\\repos\\LocadoraVeiculos\\LocadoraVeiculos\\appsettings.json",
+              "RelativeToolTip": "LocadoraVeiculos\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-02T23:04:13.907Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "LocadoraContext.cs",
+              "DocumentMoniker": "C:\\Users\\felip\\source\\repos\\LocadoraVeiculos\\LocadoraVeiculos\\Data\\LocadoraContext.cs",
+              "RelativeDocumentMoniker": "LocadoraVeiculos\\Data\\LocadoraContext.cs",
+              "ToolTip": "C:\\Users\\felip\\source\\repos\\LocadoraVeiculos\\LocadoraVeiculos\\Data\\LocadoraContext.cs",
+              "RelativeToolTip": "LocadoraVeiculos\\Data\\LocadoraContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T02:02:54.695Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Categoria.cs",
+              "DocumentMoniker": "C:\\Users\\felip\\source\\repos\\LocadoraVeiculos\\LocadoraVeiculos\\Models\\Categoria.cs",
+              "RelativeDocumentMoniker": "LocadoraVeiculos\\Models\\Categoria.cs",
+              "ToolTip": "C:\\Users\\felip\\source\\repos\\LocadoraVeiculos\\LocadoraVeiculos\\Models\\Categoria.cs",
+              "RelativeToolTip": "LocadoraVeiculos\\Models\\Categoria.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T01:56:00.247Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Veiculo.cs",
+              "DocumentMoniker": "C:\\Users\\felip\\source\\repos\\LocadoraVeiculos\\LocadoraVeiculos\\Models\\Veiculo.cs",
+              "RelativeDocumentMoniker": "LocadoraVeiculos\\Models\\Veiculo.cs",
+              "ToolTip": "C:\\Users\\felip\\source\\repos\\LocadoraVeiculos\\LocadoraVeiculos\\Models\\Veiculo.cs",
+              "RelativeToolTip": "LocadoraVeiculos\\Models\\Veiculo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T01:11:00.606Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Aluguel.cs",
+              "DocumentMoniker": "C:\\Users\\felip\\source\\repos\\LocadoraVeiculos\\LocadoraVeiculos\\Models\\Aluguel.cs",
+              "RelativeDocumentMoniker": "LocadoraVeiculos\\Models\\Aluguel.cs",
+              "ToolTip": "C:\\Users\\felip\\source\\repos\\LocadoraVeiculos\\LocadoraVeiculos\\Models\\Aluguel.cs",
+              "RelativeToolTip": "LocadoraVeiculos\\Models\\Aluguel.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAADwvwwAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T01:07:45.034Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "C:\\Users\\felip\\source\\repos\\LocadoraVeiculos\\LocadoraVeiculos\\Models\\Cliente.cs",
+              "RelativeDocumentMoniker": "LocadoraVeiculos\\Models\\Cliente.cs",
+              "ToolTip": "C:\\Users\\felip\\source\\repos\\LocadoraVeiculos\\LocadoraVeiculos\\Models\\Cliente.cs",
+              "RelativeToolTip": "LocadoraVeiculos\\Models\\Cliente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T01:07:30.221Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Fabricante.cs",
+              "DocumentMoniker": "C:\\Users\\felip\\source\\repos\\LocadoraVeiculos\\LocadoraVeiculos\\Models\\Fabricante.cs",
+              "RelativeDocumentMoniker": "LocadoraVeiculos\\Models\\Fabricante.cs",
+              "ToolTip": "C:\\Users\\felip\\source\\repos\\LocadoraVeiculos\\LocadoraVeiculos\\Models\\Fabricante.cs",
+              "RelativeToolTip": "LocadoraVeiculos\\Models\\Fabricante.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T01:07:19.222Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\felip\\source\\repos\\LocadoraVeiculos\\LocadoraVeiculos\\Program.cs",
+              "RelativeDocumentMoniker": "LocadoraVeiculos\\Program.cs",
+              "ToolTip": "C:\\Users\\felip\\source\\repos\\LocadoraVeiculos\\LocadoraVeiculos\\Program.cs",
+              "RelativeToolTip": "LocadoraVeiculos\\Program.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T01:00:49.44Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
