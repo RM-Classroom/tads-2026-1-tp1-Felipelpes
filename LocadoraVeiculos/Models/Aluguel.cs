@@ -9,14 +9,17 @@ namespace LocadoraVeiculos.Models
         [Required]
         public DateTime DataInicio { get;set;}
         [Required]
-        public DateTime DataDevolucao {get;set;}
+        public DateTime? DataDevolucao {get;set;}
         [Required]
         public int QuilometragemInicial { get; set; }
 
         public int? QuilometragemFinal { get; set; }
 
         [Required]
+        [Column(TypeName = "decimal(10,2)")]
         public decimal ValorDiaria { get; set; }
+        [Column(TypeName = "decimal(10,2)")]
+        public decimal? ValorTotal { get; set; }
 
         [Required]
         public int ClienteId { get; set; }
